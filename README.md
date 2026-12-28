@@ -2,7 +2,7 @@
 
 ![Mekkdo](documentation/image1.png)
 
-**[mekkdo.com](https://mekkdo.com)**
+**[font.mekkdo.com](https://font.mekkdo.com)**
 
 Mekkdo is an Arabic and Latin headline typeface. It grew out of the MEKK logo: one pen of even thickness, leaning to the right, with round ends and inner corners that look bitten. Both scripts share that pen, but each keeps its own balance: Latin horizontals are a little lighter than the verticals, Arabic baselines a little heavier.
 
