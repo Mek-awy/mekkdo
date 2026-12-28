@@ -1,0 +1,8 @@
+venv/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+sources/drawing/*.pkl
+sources/build.ninja
+.ninja_*

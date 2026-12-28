@@ -1,0 +1,14 @@
+# gftools builder sources/config.yaml
+sources:
+  - Mekkdo.designspace
+familyName: "Mekkdo"
+axisOrder:
+  - opsz
+  - wdth
+  - wght
+buildVariable: true
+buildStatic: false
+buildOTF: false
+buildWebfont: true
+autohintTTF: false
+flattenComponents: true
