@@ -2,6 +2,8 @@
 
 ![Mekkdo](documentation/image1.png)
 
+**[mekkdo.com](https://mekkdo.com)**
+
 Mekkdo is an Arabic and Latin headline typeface. It grew out of the MEKK logo: one pen of even thickness, leaning to the right, with round ends and inner corners that look bitten. Both scripts share that pen, but each keeps its own balance: Latin horizontals are a little lighter than the verticals, Arabic baselines a little heavier.
 
 It is made for large sizes. It has full Latin capitals and lowercase.
@@ -30,6 +32,33 @@ It is made for large sizes. It has full Latin capitals and lowercase.
 - `frac`, `sups`, `subs`, `numr`, `dnom`, `ordn`: fractions, small raised and lowered figures, ordinals.
 - `salt`: long tails for the last letter of an Arabic word.
 - Arabic marks, Persian and Urdu letters, and accented Latin letters in both cases.
+
+## Posters
+
+116 posters, all set in Mekkdo.
+
+![All posters](documentation/posters/all.jpg)
+
+<img src="documentation/posters/116.jpg" width="24%" alt="Mekkdo poster 116">
+<img src="documentation/posters/104.jpg" width="24%" alt="Mekkdo poster 104">
+<img src="documentation/posters/113.jpg" width="24%" alt="Mekkdo poster 113">
+<img src="documentation/posters/84.jpg" width="24%" alt="Mekkdo poster 84">
+<img src="documentation/posters/35.jpg" width="24%" alt="Mekkdo poster 35">
+<img src="documentation/posters/71.jpg" width="24%" alt="Mekkdo poster 71">
+<img src="documentation/posters/18.jpg" width="24%" alt="Mekkdo poster 18">
+<img src="documentation/posters/81.jpg" width="24%" alt="Mekkdo poster 81">
+<img src="documentation/posters/120.jpg" width="24%" alt="Mekkdo poster 120">
+<img src="documentation/posters/96.jpg" width="24%" alt="Mekkdo poster 96">
+<img src="documentation/posters/50.jpg" width="24%" alt="Mekkdo poster 50">
+<img src="documentation/posters/56.jpg" width="24%" alt="Mekkdo poster 56">
+<img src="documentation/posters/37.jpg" width="24%" alt="Mekkdo poster 37">
+<img src="documentation/posters/64.jpg" width="24%" alt="Mekkdo poster 64">
+<img src="documentation/posters/99.jpg" width="24%" alt="Mekkdo poster 99">
+<img src="documentation/posters/82.jpg" width="24%" alt="Mekkdo poster 82">
+<img src="documentation/posters/105.jpg" width="24%" alt="Mekkdo poster 105">
+<img src="documentation/posters/55.jpg" width="24%" alt="Mekkdo poster 55">
+<img src="documentation/posters/93.jpg" width="24%" alt="Mekkdo poster 93">
+<img src="documentation/posters/78.jpg" width="24%" alt="Mekkdo poster 78">
 
 ## Building
 
@@ -105,4 +134,4 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at https://openfontlicense.org
 
-The license covers the font. It does not grant any right to use the MEKK logo or brand.
+The license covers the font. It does not grant any right to use the MEKK logo or brand, or the posters and photos in `documentation/`.
