@@ -69,8 +69,11 @@ def bridge(A,B,m,neck,cap,step=7):
 ONS=[1]+[0]*5+[1,1,1,1]+[0]*5+[1,1,1]
 def place(A,B,x,G,far,near_=130):
     """how far B, now at x, has to move so that its ink stays G away from A"""
-    lo,hi=-far,near_
-    if affinity.translate(B,x+lo,0).distance(A)>=G:return lo
+    clear=lambda s:affinity.translate(B,x+s,0).distance(A)>=G
+    hi=near_
+    while hi-10>=-far and clear(hi-10):hi-=10          # B comes in from the right: a thin letter must not pass through A to a clear spot behind it
+    if hi-10<-far:return -far
+    lo=hi-10
     for _ in range(13):
         s=(lo+hi)/2
         if affinity.translate(B,x+s,0).distance(A)>=G:hi=s
