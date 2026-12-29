@@ -3,3 +3,8 @@
 # Name or Organization <email address>
 
 Mohamed Mekawy (https://mekawy.pm/)
+
+# AI disclosure
+# The design is based on Mohamed Mekawy's own MEKK logo. AI tools were used
+# for the drawing and the programming, under his direction. No existing font
+# was used as a source for the outlines.

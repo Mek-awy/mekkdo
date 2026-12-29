@@ -124,4 +124,4 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at https://openfontlicense.org
 
-The license covers the font. It does not grant any right to use the MEKK logo or brand, or the posters and photos in `documentation/`, or the pictures and poster looks in `site/`.
+The license covers the font. It does not grant any right to use the MEKK logo or brand, or the posters and photos in `documentation/`. See `documentation/image-license.txt`.
