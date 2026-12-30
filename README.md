@@ -1,18 +1,18 @@
+<p align="center"><a href="https://font.mekkdo.com"><img src="documentation/specimen/hero.gif" width="100%" alt="The word Mekkdo changing weight and width, with Arabic under it"></a></p>
+
 # Mekkdo
 
-![Mekkdo](documentation/image1.png)
+An Arabic and Latin headline typeface. One pen of even thickness draws both scripts, leaning to the right, with round ends and inner corners that look bitten. It grew out of the MEKK logo.
 
-**[font.mekkdo.com](https://font.mekkdo.com)** · **[The whole presentation, 49 pages, PDF](documentation/Mekkdo.pdf)**
+**[Try it at font.mekkdo.com](https://font.mekkdo.com)**, or open [the guide, 49 pages, PDF](documentation/Mekkdo.pdf). Free under the [Open Font License](OFL.txt).
 
-Mekkdo is an Arabic and Latin headline typeface. It grew out of the MEKK logo: one pen of even thickness, leaning to the right, with round ends and inner corners that look bitten. Both scripts share that pen, but each keeps its own balance: Latin horizontals are a little lighter than the verticals, Arabic baselines a little heavier.
+It is made for large sizes. The two scripts share the pen, but each keeps its own balance: Latin horizontals are a little lighter than the verticals, Arabic baselines a little heavier.
 
-It is made for large sizes. It has full Latin capitals and lowercase.
+## Nine weights, four widths, one file
 
-![Weights](documentation/image2.png)
+![Nine weights, from 100 to 900, in English and Arabic](documentation/specimen/weights.png)
 
-![DO dots](documentation/image3.png)
-
-## Axes
+![Four widths: 50, 75, 100 and 150](documentation/specimen/widths.png)
 
 | Axis | Tag | Range | Default |
 |---|---|---|---|
@@ -20,7 +20,15 @@ It is made for large sizes. It has full Latin capitals and lowercase.
 | Width | `wdth` | 50 to 150 | 100 |
 | Optical size | `opsz` | 17 to 96 | 96 |
 
-## Features
+## What it does
+
+<p>
+<img src="documentation/specimen/kashida.gif" width="49%" alt="An Arabic word stretching as tatweel characters are typed">
+<img src="documentation/specimen/liquid.gif" width="49%" alt="The word LIQUID with its letters melting into each other">
+<img src="documentation/specimen/dots.gif" width="49%" alt="Arabic dots turning into a small D and O">
+<img src="documentation/specimen/sets.gif" width="49%" alt="Other shapes for E, a, I, 4, 6 and zero">
+</p>
+
 
 - Kashida: type one or more tatweel characters and the letter itself stretches, from two up to five steps.
 - `ss01` Liquid: letters move closer and melt into each other. It works on Latin letters and figures, in every weight and width.
@@ -33,13 +41,54 @@ It is made for large sizes. It has full Latin capitals and lowercase.
 - `salt`: long tails for the last letter of an Arabic word.
 - Arabic marks, Persian and Urdu letters, and accented Latin letters in both cases.
 
+## Letters
+
+![Latin capitals and the Arabic alphabet](documentation/specimen/letters.png)
+
+## Out there
+
+Mockups made for the guide.
+
+<p>
+<img src="documentation/in-use/loud.jpg" width="49%" alt="The word LOUD over a stadium">
+<img src="documentation/in-use/big.jpg" width="49%" alt="A large Arabic word on the side of a building">
+<img src="documentation/in-use/late.jpg" width="49%" alt="The words LATE? RUN. along a metro train">
+<img src="documentation/in-use/sail.jpg" width="49%" alt="An Arabic word on the sail of a boat">
+</p>
+
 ## Posters
 
-116 posters, all set in Mekkdo.
+All set in Mekkdo.
 
-![All posters](documentation/posters/all.jpg)
+![A wall of posters](documentation/posters/all.jpg)
+
+<details>
+<summary>20 of them, larger</summary>
+<br>
 
 <p><img src="documentation/posters/116.jpg" width="24%" alt="Mekkdo poster 116"> <img src="documentation/posters/104.jpg" width="24%" alt="Mekkdo poster 104"> <img src="documentation/posters/113.jpg" width="24%" alt="Mekkdo poster 113"> <img src="documentation/posters/84.jpg" width="24%" alt="Mekkdo poster 84"> <img src="documentation/posters/35.jpg" width="24%" alt="Mekkdo poster 35"> <img src="documentation/posters/71.jpg" width="24%" alt="Mekkdo poster 71"> <img src="documentation/posters/18.jpg" width="24%" alt="Mekkdo poster 18"> <img src="documentation/posters/81.jpg" width="24%" alt="Mekkdo poster 81"> <img src="documentation/posters/120.jpg" width="24%" alt="Mekkdo poster 120"> <img src="documentation/posters/96.jpg" width="24%" alt="Mekkdo poster 96"> <img src="documentation/posters/50.jpg" width="24%" alt="Mekkdo poster 50"> <img src="documentation/posters/56.jpg" width="24%" alt="Mekkdo poster 56"> <img src="documentation/posters/37.jpg" width="24%" alt="Mekkdo poster 37"> <img src="documentation/posters/64.jpg" width="24%" alt="Mekkdo poster 64"> <img src="documentation/posters/99.jpg" width="24%" alt="Mekkdo poster 99"> <img src="documentation/posters/82.jpg" width="24%" alt="Mekkdo poster 82"> <img src="documentation/posters/105.jpg" width="24%" alt="Mekkdo poster 105"> <img src="documentation/posters/55.jpg" width="24%" alt="Mekkdo poster 55"> <img src="documentation/posters/93.jpg" width="24%" alt="Mekkdo poster 93"> <img src="documentation/posters/78.jpg" width="24%" alt="Mekkdo poster 78"></p>
+
+</details>
+
+## On a website
+
+```css
+@font-face {
+  font-family: "Mekkdo";
+  src: url("Mekkdo[opsz,wdth,wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 50% 150%;
+}
+
+h1 {
+  font-family: "Mekkdo";
+  font-weight: 900;
+  font-stretch: 150%;
+  font-feature-settings: "ss01"; /* Liquid */
+}
+```
+
+The file is in [`fonts/webfonts`](fonts/webfonts). The desktop file is in [`fonts/variable`](fonts/variable).
 
 ## Building
 
@@ -69,6 +118,10 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 - Liquid: about 1,600 of the bridges between letters are redrawn. The joins are smooth at the weights in between, not only at the drawn ones.
 - Thin weights: letters such as T and i, or C and 4, no longer run into each other.
+
+<details>
+<summary>Earlier versions</summary>
+<br>
 
 **Version 1.009**
 
@@ -126,6 +179,8 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 **Version 1.000**
 
 - First version.
+
+</details>
 
 ## License
 

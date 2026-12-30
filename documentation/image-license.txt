@@ -1,5 +1,6 @@
 The SIL Open Font License in OFL.txt covers the Mekkdo font software.
 
 It does not cover the pictures in this folder: the posters in posters/, the
-photos in them, and the pages of Mekkdo.pdf. They are here to show the font in
+pictures in in-use/ and specimen/, the photos in them, and the pages of
+Mekkdo.pdf. They are here to show the font in
 use. No right is given to use them, or the MEKK logo or brand, for anything else.
