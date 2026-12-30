@@ -115,6 +115,16 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 ## Changelog
 
+**Version 1.013**
+
+- 64 new characters, 529 in all: Latin letters such as Ŋ, Ŧ, Ǧ, Ǿ and Ʒ, and Arabic letters such as ٻ, ٺ, ڜ, ڥ and ڨ.
+- Thin weights: signs keep their distance from what is next to them, as in 10:30, C-3 and «E».
+- Letters no longer lean into each other around a small sign, as in L’A, F.A and 7.4.
+
+<details>
+<summary>Earlier versions</summary>
+<br>
+
 **Version 1.012**
 
 - The 6 keeps its shape between Light and Black at small sizes.
@@ -122,10 +132,6 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 - Smoother curves in the two-story a, &, §, ł and the capital ß of the small capitals.
 - + = × ÷ − are now as wide as < and >, and the minus is a sign of its own.
 - Liquid: six bridges end cleaner.
-
-<details>
-<summary>Earlier versions</summary>
-<br>
 
 **Version 1.011**
 
