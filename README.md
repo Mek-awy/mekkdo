@@ -96,6 +96,7 @@ The sources are UFO files (packed, `.ufoz`) with a designspace, in `sources/`.
 
     pip install -r requirements.txt
     gftools builder sources/config.yaml
+    python sources/finish.py fonts/variable/*.ttf fonts/webfonts/*.woff2
 
 `sources/drawing/` holds the scripts that draw the masters. They are only needed to redraw letters by rule; the UFO files can be edited directly in any font editor. To run them:
 
@@ -114,16 +115,24 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 ## Changelog
 
+**Version 1.012**
+
+- The 6 keeps its shape between Light and Black at small sizes.
+- Arabic: the eye of the tah moves evenly from weight to weight.
+- Smoother curves in the two-story a, &, §, ł and the capital ß of the small capitals.
+- + = × ÷ − are now as wide as < and >, and the minus is a sign of its own.
+- Liquid: six bridges end cleaner.
+
+<details>
+<summary>Earlier versions</summary>
+<br>
+
 **Version 1.011**
 
 - Arabic: the eye of the damma and the tanween stays open and round in heavy, wide styles.
 - Two-story a (`ss05`): a smooth bowl in the heavy weights.
 - Liquid: C and y stay joined in light, wide styles.
 - Arabic: U+0658 is drawn without a dot.
-
-<details>
-<summary>Earlier versions</summary>
-<br>
 
 **Version 1.010**
 
