@@ -1,5 +1,5 @@
 family=Mekkdo
 year=2026
 url=https://github.com/Mek-awy/mekkdo
-version=1.010
+version=1.011
 designer=Mohamed Mekawy

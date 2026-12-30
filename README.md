@@ -104,7 +104,7 @@ The sources are UFO files (packed, `.ufoz`) with a designspace, in `sources/`.
 
 They need numpy, numba, shapely, fonttools and ufoLib2.
 
-The Liquid bridges were refined after that step, so the files in `sources/masters` and `sources/features.fea` are the ones to build from.
+The Liquid bridges and a few letters were refined after that step, so the files in `sources/masters` and `sources/features.fea` are the ones to build from.
 
 `FACE=DO OUT=some/folder python assemble.py` draws Mekkdo DO, the louder sister: every opening inside a letter is cut as a D or an O.
 
@@ -114,14 +114,21 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 ## Changelog
 
-**Version 1.010**
+**Version 1.011**
 
-- Liquid: about 1,600 of the bridges between letters are redrawn. The joins are smooth at the weights in between, not only at the drawn ones.
-- Thin weights: letters such as T and i, or C and 4, no longer run into each other.
+- Arabic: the eye of the damma and the tanween stays open and round in heavy, wide styles.
+- Two-story a (`ss05`): a smooth bowl in the heavy weights.
+- Liquid: C and y stay joined in light, wide styles.
+- Arabic: U+0658 is drawn without a dot.
 
 <details>
 <summary>Earlier versions</summary>
 <br>
+
+**Version 1.010**
+
+- Liquid: about 1,600 of the bridges between letters are redrawn. The joins are smooth at the weights in between, not only at the drawn ones.
+- Thin weights: letters such as T and i, or C and 4, no longer run into each other.
 
 **Version 1.009**
 
