@@ -115,15 +115,19 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 ## Changelog
 
+**Version 1.014**
+
+- The links written inside the font files now lead to mekkdo.com and font.mekkdo.com. The letters and the spacing are the same as in 1.013.
+
+<details>
+<summary>Earlier versions</summary>
+<br>
+
 **Version 1.013**
 
 - 64 new characters, 529 in all: Latin letters such as Ŋ, Ŧ, Ǧ, Ǿ and Ʒ, and Arabic letters such as ٻ, ٺ, ڜ, ڥ and ڨ.
 - Thin weights: signs keep their distance from what is next to them, as in 10:30, C-3 and «E».
 - Letters no longer lean into each other around a small sign, as in L’A, F.A and 7.4.
-
-<details>
-<summary>Earlier versions</summary>
-<br>
 
 **Version 1.012**
 

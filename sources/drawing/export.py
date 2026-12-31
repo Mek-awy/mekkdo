@@ -20,7 +20,7 @@ def ufo(k):
     f=fonts[k];gt=f['glyf'];w,d,o=LOC[k];uf=ufoLib2.Font();I=uf.info
     I.familyName=FAM;I.styleName=f'wght{w} wdth{d} opsz{o}' if k else 'Regular';I.unitsPerEm=UPM;I.capHeight=round(700*U);I.xHeight=round(506*U);I.ascender=round(940*U);I.descender=-round(490*U);I.italicAngle=0
     I.versionMajor,I.versionMinor=int(VER.split('.')[0]),int(VER.split('.')[1]);I.copyright=f'Copyright {YEAR} The {FAM} Project Authors ({URL})'
-    I.openTypeNameDesigner=DESIGNER;I.openTypeNameDesignerURL='https://mekawy.pm/';I.openTypeNameManufacturer='Mekawy';I.openTypeNameManufacturerURL='https://mekawy.pm/'
+    I.openTypeNameDesigner=DESIGNER;I.openTypeNameDesignerURL='https://mekkdo.com/';I.openTypeNameManufacturer='Mekawy';I.openTypeNameManufacturerURL='https://font.mekkdo.com/'
     I.openTypeNameLicense='This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org';I.openTypeNameLicenseURL='https://openfontlicense.org'
     I.openTypeNameDescription='A bilingual Arabic and Latin headline typeface with weight, width and optical size axes.'
     I.openTypeOS2VendorID='NONE';I.openTypeOS2Type=[];I.openTypeOS2Selection=[7];I.openTypeOS2TypoAscender=round(940*U);I.openTypeOS2TypoDescender=-round(490*U);I.openTypeOS2TypoLineGap=0

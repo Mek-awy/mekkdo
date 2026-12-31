@@ -2,7 +2,7 @@
 # Names should be added to this file as:
 # Name or Organization <email address>
 
-Mohamed Mekawy (https://mekawy.pm/)
+Mohamed Mekawy (https://mekkdo.com/)
 
 # AI disclosure
 # The design is based on Mohamed Mekawy's own MEKK logo. AI tools were used
