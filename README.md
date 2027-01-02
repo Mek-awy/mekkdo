@@ -115,13 +115,19 @@ Mekkdo is a project by Mohamed Mekawy and grows from his MEKK logo. No existing 
 
 ## Changelog
 
-**Version 1.014**
+**Version 1.015**
 
-- The links written inside the font files now lead to mekkdo.com and font.mekkdo.com. The letters and the spacing are the same as in 1.013.
+- Arabic, heavy weights: ح, ج and خ are open, and ح can no longer pass for ع.
+- Arabic, heavy weights: the space inside ص, ض, ط and ظ is larger.
+- These letters join the ones beside them without a step.
 
 <details>
 <summary>Earlier versions</summary>
 <br>
+
+**Version 1.014**
+
+- The links written inside the font files now lead to mekkdo.com and font.mekkdo.com. The letters and the spacing are the same as in 1.013.
 
 **Version 1.013**
 

@@ -58,7 +58,6 @@ oe
 oslash
 oslashacute
 qaf.s.salt
-sad.i.k3
 scedilla
 sterling
 u
@@ -77,8 +76,6 @@ uni01D3
 uni01D4
 uni021E
 uni061F
-uni0635.init.k3
-uni0636.init.k3
 uni0641.init.k5
 uni0641.medi
 uni0641.medi.k5
